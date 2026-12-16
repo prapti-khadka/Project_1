@@ -1,0 +1,16 @@
+body{
+    display:flex;
+    min-height: 100px;
+    flex-direction: row;
+    border: 2px solid black;
+    gap: 10px;
+    justify-content: center;
+}
+
+
+.box{
+    border: 1px solid black;
+    height: 50PX;
+    width: 50PX;
+    background-color: red;
+}

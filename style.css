@@ -1,0 +1,29 @@
+ h1{
+            color: rgb(77, 95, 5);
+            font-size: xx-large;
+            font-weight: lighter;
+    }
+
+ p{
+            font-size: 30px;
+            color: rgb(251, 2, 2);
+            font-style: oblique;
+    }
+body{
+    background-color: rgb(174, 187, 174);
+}  
+
+.highlight{
+   
+        color: blueviolet;
+    
+
+}
+#main-title{
+    color: purple;
+    text-align: center;
+}
+
+
+ 
+    
